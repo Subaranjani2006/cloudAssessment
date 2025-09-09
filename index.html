@@ -1,37 +1,125 @@
 <!doctype html>
-<html>
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  </head>
-  <body>
-    <nav class="bg-black">
-        <ul class="flex space-x-6">
-            <li>
-                <a href="./index.html" class="text-white">HOME</a>
-            </li>
-            <li>
-                <a href="./about.html" class="text-white">ABOUT</a>
-            </li>
-            <li>
-                <a href="./" class="text-white">CONTACT</a>
-            </li>
-            <li>
-                <a href= "./" class="text-white">MORE</a>
-            </li>
-            <li></li>
-            
-        </ul>
-    </nav>
-    <footer class="bg-pink-700">
-        <h1 class="text-blue-700">
-                 this is footer</h1>
- 
-    </footer>
-  </body>
-</html>
-        
-            
-  </body>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Professional Webpage</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+  <!-- Navigation -->
+  <nav class="bg-black p-4">
+    <ul class="flex space-x-6 text-white">
+      <li><a href="./index.html">HOME</a></li>
+      <li><a href="./about.html">ABOUT</a></li>
+      <li><a href="./contact.html">CONTACT</a></li>
+      <li><a href="./more.html">MORE</a></li>
+    </ul>
+  </nav>
+
+  <!-- Section 1: Welcome -->
+  <section class="bg-white py-16 px-6">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-6">Welcome to Our Website</h2>
+      <p class="text-lg text-gray-600 mb-4">We are excited to have you here! Explore our services and see what we can do for you.</p>
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=80" 
+           alt="Team working on a project" 
+           class="mx-auto rounded-lg shadow-lg mb-6">
+      <a href="./about.html" class="inline-block bg-blue-600 hover:bg-blue-700 text-white py-2 px-4 rounded transition">Learn More</a>
+    </div>
+  </section>
+
+  <!-- Section 2: Services -->
+  <section class="bg-gray-100 py-16 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-10">Our Services</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-lg shadow">
+          <h3 class="text-xl font-semibold mb-2">Web Development</h3>
+          <p class="text-gray-600 mb-4">Custom websites built with performance and scalability in mind.</p>
+          <a href="#" class="text-blue-600 hover:underline">Read more →</a>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow">
+          <h3 class="text-xl font-semibold mb-2">UI/UX Design</h3>
+          <p class="text-gray-600 mb-4">Beautiful, intuitive designs focused on user experience.</p>
+          <a href="#" class="text-blue-600 hover:underline">Read more →</a>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow">
+          <h3 class="text-xl font-semibold mb-2">Consulting</h3>
+          <p class="text-gray-600 mb-4">Expert advice to help grow your digital business.</p>
+          <a href="#" class="text-blue-600 hover:underline">Read more →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Portfolio -->
+  <section class="bg-white py-16 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-10">Our Portfolio</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-gray-50 p-4 rounded-lg shadow">
+          <img src="https://images.unsplash.com/photo-1581093588401-99bcdfe27a65?auto=format&fit=crop&w=800&q=80" 
+               class="rounded mb-4" 
+               alt="E-commerce website project">
+          <h4 class="text-xl font-semibold mb-2">Project One</h4>
+          <p class="text-gray-600">An e-commerce platform developed for a local brand with custom cart and payment integration.</p>
+        </div>
+        <div class="bg-gray-50 p-4 rounded-lg shadow">
+          <img src="https://images.unsplash.com/photo-1581093588791-5d230f3f923c?auto=format&fit=crop&w=800&q=80" 
+               class="rounded mb-4" 
+               alt="Mobile fitness app project">
+          <h4 class="text-xl font-semibold mb-2">Project Two</h4>
+          <p class="text-gray-600">A mobile-first web app for booking fitness classes and managing schedules.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Testimonials -->
+  <section class="bg-gray-100 py-16 px-6">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-10">What Our Clients Say</h2>
+      <div class="space-y-8">
+        <div class="bg-white p-6 rounded shadow">
+          <p class="text-gray-700 italic">“Their work exceeded our expectations. The team was professional, responsive, and highly skilled.”</p>
+          <p class="text-right text-sm mt-4 text-gray-500">— Alex Johnson, CEO of TechWave</p>
+        </div>
+        <div class="bg-white p-6 rounded shadow">
+          <p class="text-gray-700 italic">“We’ve seen a 40% increase in traffic since launching the new website they built for us.”</p>
+          <p class="text-right text-sm mt-4 text-gray-500">— Maria Chen, Founder of FitWell</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Contact -->
+  <section class="bg-white py-16 px-6">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-6">Get in Touch</h2>
+      <form class="space-y-4">
+        <div>
+          <label class="block text-gray-700">Name</label>
+          <input type="text" class="w-full border border-gray-300 rounded px-4 py-2" placeholder="Your name">
+        </div>
+        <div>
+          <label class="block text-gray-700">Email</label>
+          <input type="email" class="w-full border border-gray-300 rounded px-4 py-2" placeholder="Your email">
+        </div>
+        <div>
+          <label class="block text-gray-700">Message</label>
+          <textarea class="w-full border border-gray-300 rounded px-4 py-2" rows="4" placeholder="Your message"></textarea>
+        </div>
+        <button type="submit" class="bg-blue-600 text-white py-2 px-6 rounded hover:bg-blue-700 transition">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 p-6 mt-10 text-white text-center">
+    <p>&copy; 2025 Your Company Name. All rights reserved.</p>
+  </footer>
+
+</body>
 </html>
